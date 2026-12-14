@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0b12">
+<meta name="description" content="Pulse: your money, energy and time in one place.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Pulse">
+<title>Pulse</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="main"></main>
+
+<nav id="nav" hidden>
+  <button data-act="go" data-arg="home"><span>◉</span><em>Home</em></button>
+  <button data-act="go" data-arg="money"><span>◈</span><em>Money</em></button>
+  <button id="fab" data-act="quick" aria-label="Quick add"><span>+</span></button>
+  <button data-act="go" data-arg="energy"><span>ϟ</span><em>Energy</em></button>
+  <button data-act="go" data-arg="time"><span>◷</span><em>Time</em></button>
+</nav>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="scrim"></div>
+  <div class="panel" role="dialog" aria-modal="true">
+    <div class="grip" data-act="close"></div>
+    <div class="sheet-body"></div>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
